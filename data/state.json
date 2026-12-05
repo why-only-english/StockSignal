@@ -14,19 +14,19 @@
     "drawdown_limit": 0.09
   },
   "latest": {
-    "date": "2026-12-03",
-    "close": 27610.9921875,
-    "vix": 18.459999084472656,
-    "ma": 27598.901046875,
+    "date": "2026-12-04",
+    "close": 26895.38671875,
+    "vix": 21.67,
+    "ma": 27603.7143828125,
     "high": 31224.470703125,
-    "vix10": 24.746999908447265,
-    "drawdown": 0.1157258532892715,
-    "distance": 0.0004381022492332409,
+    "vix10": 24.07,
+    "drawdown": 0.13864395094267323,
+    "distance": -0.025660592420255646,
     "market": "bear",
     "target": "CASH",
     "changed": false,
     "initial": false,
-    "effective_date": "2026-12-04"
+    "effective_date": "2026-12-07"
   },
   "history": [
     {
@@ -91297,13 +91297,27 @@
     },
     {
       "date": "2026-12-03",
-      "close": 27610.9921875,
-      "vix": 18.459999084472656,
-      "ma": 27598.901046875,
+      "close": 27610.990234375,
+      "vix": 18.46,
+      "ma": 27598.9010390625,
       "high": 31224.470703125,
-      "vix10": 24.746999908447265,
-      "drawdown": 0.1157258532892715,
-      "distance": 0.0004381022492332409,
+      "vix10": 24.747,
+      "drawdown": 0.11572591584037184,
+      "distance": 0.0004380317642136422,
+      "market": "bear",
+      "target": "CASH",
+      "changed": false,
+      "initial": false
+    },
+    {
+      "date": "2026-12-04",
+      "close": 26895.38671875,
+      "vix": 21.67,
+      "ma": 27603.7143828125,
+      "high": 31224.470703125,
+      "vix10": 24.07,
+      "drawdown": 0.13864395094267323,
+      "distance": -0.025660592420255646,
       "market": "bear",
       "target": "CASH",
       "changed": false,
@@ -91311,13 +91325,8 @@
     }
   ],
   "source_start": "2000-01-03",
-  "expected_date": "2026-12-03",
+  "expected_date": "2026-12-04",
   "calendar": [
-    {
-      "date": "2026-11-24",
-      "close": "2026-11-24T21:00:00+00:00",
-      "open": "2026-11-24T14:30:00+00:00"
-    },
     {
       "date": "2026-11-25",
       "close": "2026-11-25T21:00:00+00:00",
@@ -92728,8 +92737,6 @@
     "ndx": "Yahoo Finance / yfinance / ^NDX Close (unadjusted)",
     "vix": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
     "vix_fallback": "Yahoo Finance / yfinance / ^VIX Close",
-    "vix_fallback_dates": [
-      "2026-12-03"
-    ]
+    "vix_fallback_dates": []
   }
 }
