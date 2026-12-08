@@ -2,7 +2,7 @@
   "schema": 1,
   "initial_krw": 10000000,
   "start": "2010-02-11",
-  "end": "2026-12-04",
+  "end": "2026-12-07",
   "signal_config": {
     "version": "tripod-1.0",
     "symbol": "^NDX",
@@ -29632,6 +29632,13 @@
       "QLD": 787908872.71,
       "TQQQ": 2149253047.92,
       "strategy": 444146658.43
+    },
+    {
+      "date": "2026-12-07",
+      "QQQ": 152528853.89,
+      "QLD": 762313486.12,
+      "TQQQ": 2046348900.49,
+      "strategy": 443974496.66
     }
   ],
   "dividend_threshold_years": {
