@@ -14,19 +14,19 @@
     "drawdown_limit": 0.09
   },
   "latest": {
-    "date": "2026-12-21",
-    "close": 27897.916015625,
-    "vix": 17.0,
-    "ma": 27662.6070390625,
+    "date": "2026-12-22",
+    "close": 27528.255859375,
+    "vix": 17.350000381469727,
+    "ma": 27670.3687578125,
     "high": 31224.470703125,
-    "vix10": 22.059000000000005,
-    "drawdown": 0.10653678389389232,
-    "distance": 0.008506391904068211,
+    "vix10": 21.611000038146972,
+    "drawdown": 0.11837558045075448,
+    "distance": -0.005135923546280008,
     "market": "bear",
     "target": "CASH",
     "changed": false,
     "initial": false,
-    "effective_date": "2026-12-22"
+    "effective_date": "2026-12-23"
   },
   "history": [
     {
@@ -91465,13 +91465,27 @@
     },
     {
       "date": "2026-12-21",
-      "close": 27897.916015625,
+      "close": 27897.919921875,
       "vix": 17.0,
-      "ma": 27662.6070390625,
+      "ma": 27662.6070546875,
       "high": 31224.470703125,
       "vix10": 22.059000000000005,
-      "drawdown": 0.10653678389389232,
-      "distance": 0.008506391904068211,
+      "drawdown": 0.10653665879169164,
+      "distance": 0.008506532544900747,
+      "market": "bear",
+      "target": "CASH",
+      "changed": false,
+      "initial": false
+    },
+    {
+      "date": "2026-12-22",
+      "close": 27528.255859375,
+      "vix": 17.350000381469727,
+      "ma": 27670.3687578125,
+      "high": 31224.470703125,
+      "vix10": 21.611000038146972,
+      "drawdown": 0.11837558045075448,
+      "distance": -0.005135923546280008,
       "market": "bear",
       "target": "CASH",
       "changed": false,
@@ -91479,7 +91493,7 @@
     }
   ],
   "source_start": "2000-01-03",
-  "expected_date": "2026-12-21",
+  "expected_date": "2026-12-22",
   "calendar": [
     {
       "date": "2026-12-14",
@@ -92885,12 +92899,19 @@
       "date": "2028-01-26",
       "close": "2028-01-26T21:00:00+00:00",
       "open": "2028-01-26T14:30:00+00:00"
+    },
+    {
+      "date": "2028-01-27",
+      "close": "2028-01-27T21:00:00+00:00",
+      "open": "2028-01-27T14:30:00+00:00"
     }
   ],
   "sources": {
     "ndx": "Yahoo Finance / yfinance / ^NDX Close (unadjusted)",
     "vix": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
     "vix_fallback": "Yahoo Finance / yfinance / ^VIX Close",
-    "vix_fallback_dates": []
+    "vix_fallback_dates": [
+      "2026-12-22"
+    ]
   }
 }
