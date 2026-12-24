@@ -14,19 +14,19 @@
     "drawdown_limit": 0.09
   },
   "latest": {
-    "date": "2026-12-23",
-    "close": 27865.04296875,
-    "vix": 15.680000305175781,
-    "ma": 27679.20434375,
+    "date": "2026-12-24",
+    "close": 28003.51171875,
+    "vix": 14.819999694824219,
+    "ma": 27688.6408125,
     "high": 31224.470703125,
-    "vix10": 21.10600003051758,
-    "drawdown": 0.107589581463707,
-    "distance": 0.0067140161506109575,
-    "market": "bear",
-    "target": "CASH",
-    "changed": false,
+    "vix10": 19.96499996948242,
+    "drawdown": 0.10315495865403543,
+    "distance": 0.011371844085169114,
+    "market": "bull",
+    "target": "MIX",
+    "changed": true,
     "initial": false,
-    "effective_date": "2026-12-24"
+    "effective_date": "2026-12-28"
   },
   "history": [
     {
@@ -91493,21 +91493,35 @@
     },
     {
       "date": "2026-12-23",
-      "close": 27865.04296875,
-      "vix": 15.680000305175781,
-      "ma": 27679.20434375,
+      "close": 27865.0390625,
+      "vix": 15.68,
+      "ma": 27679.204328125,
       "high": 31224.470703125,
-      "vix10": 21.10600003051758,
-      "drawdown": 0.107589581463707,
-      "distance": 0.0067140161506109575,
+      "vix10": 21.106,
+      "drawdown": 0.10758970656590769,
+      "distance": 0.006713875593099106,
       "market": "bear",
       "target": "CASH",
       "changed": false,
       "initial": false
+    },
+    {
+      "date": "2026-12-24",
+      "close": 28003.51171875,
+      "vix": 14.819999694824219,
+      "ma": 27688.6408125,
+      "high": 31224.470703125,
+      "vix10": 19.96499996948242,
+      "drawdown": 0.10315495865403543,
+      "distance": 0.011371844085169114,
+      "market": "bull",
+      "target": "MIX",
+      "changed": true,
+      "initial": false
     }
   ],
   "source_start": "2000-01-03",
-  "expected_date": "2026-12-23",
+  "expected_date": "2026-12-24",
   "calendar": [
     {
       "date": "2026-12-14",
@@ -92930,7 +92944,7 @@
     "vix": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
     "vix_fallback": "Yahoo Finance / yfinance / ^VIX Close",
     "vix_fallback_dates": [
-      "2026-12-23"
+      "2026-12-24"
     ]
   }
 }
